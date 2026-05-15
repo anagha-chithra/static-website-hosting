@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    
+    
+    <div class="bg-glow"></div>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>Brew Haven ☕</h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+        </div>
+        <div class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Crafted Coffee. Digital Experience.</h2>
+            <div class="steam-container">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <p>
+                Experience premium coffee vibes with a modern digital café.
+            </p>
+
+            <button>Order Now</button>
+        </div>
+    </section>
+
+
+    <!-- Featured Coffee Section -->
+
+<section class="coffee-section" id="menu">
+
+    <h2 class="section-title">Featured Coffee</h2>
+
+    <div class="coffee-container">
+
+        <!-- Card 1 -->
+
+        <div class="coffee-card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=800"
+            alt="Coffee">
+
+            <h3>Cappuccino</h3>
+
+            <p>Rich espresso blended with steamed milk foam.</p>
+
+            <div class="price-cart">
+                <span>$8</span>
+                <button class="add-cart">Add</button>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+
+        <div class="coffee-card">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800"
+            alt="Coffee">
+
+            <h3>Mocha Latte</h3>
+
+            <p>Chocolate infused latte with creamy texture.</p>
+
+            <div class="price-cart">
+                <span>$10</span>
+                <button class="add-cart">Add</button>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+
+        <div class="coffee-card">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=800"
+            alt="Coffee">
+
+            <h3>Cold Brew</h3>
+
+            <p>Slow brewed coffee served chilled and refreshing.</p>
+
+            <div class="price-cart">
+                <span>$9</span>
+                <button class="add-cart">Add</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Notification -->
+
+<div class="notification" id="notification">
+    Item Added To Cart ☕
+</div>
+
+
+<!-- Reviews Section -->
+
+<section class="review-section" id="reviews">
+
+    <h2 class="section-title">Customer Reviews</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+            <p>
+                “Absolutely loved the ambience and premium coffee experience.”
+            </p>
+
+            <h4>— Sarah Johnson</h4>
+        </div>
+
+        <div class="review-card">
+            <p>
+                “The digital café concept feels modern and interactive.”
+            </p>
+
+            <h4>— Michael Lee</h4>
+        </div>
+
+        <div class="review-card">
+            <p>
+                “Best UI experience I’ve seen in a café website.”
+            </p>
+
+            <h4>— Emma Watson</h4>
+        </div>
+
+    </div>
+
+</section>
+<!-- Footer -->
+
+<footer class="footer">
+
+    <h2>Brew Haven ☕</h2>
+
+    <p>
+        Crafted with passion for coffee lovers worldwide.
+    </p>
+
+    <div class="social-icons">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+    </div>
+
+    <p class="copyright">
+        © 2026 Brew Haven. All Rights Reserved.
+    </p>
+
+</footer>
+<!-- Loader -->
+
+<div class="loader">
+
+    <div class="coffee-loader"></div>
+
+</div>
+<script src="script.js"></script>
+</body>
+
+</html>
